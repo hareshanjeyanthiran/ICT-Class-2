@@ -1,7 +1,3 @@
-
-
-
-
 print("Check any probability of any event occuring. First enter your choices:")
 print("Is the student a freshman? \n1. Yes \n2. No")
 a = int(input("Enter your choice (1 or 2): "))
